@@ -1,0 +1,35 @@
+{
+  "445888" : {
+    "roomId" : 445888,
+    "question" : "什么东西你越是叫它，它就越不来？",
+    "messages" : [ {
+      "role" : "assistant",
+      "content" : "题目：什么东西你越是叫它，它就越不来？（你可以开始提问，我只会回答“是 / 否 / 与此无关”）",
+      "createdAt" : "2025-12-05 20:34:26"
+    }, {
+      "role" : "user",
+      "content" : "是实物吗",
+      "createdAt" : "2025-12-05 20:34:36"
+    }, {
+      "role" : "assistant",
+      "content" : "否",
+      "createdAt" : "2025-12-05 20:34:36"
+    }, {
+      "role" : "user",
+      "content" : "跟人有关吗",
+      "createdAt" : "2025-12-05 20:34:46"
+    }, {
+      "role" : "assistant",
+      "content" : "否",
+      "createdAt" : "2025-12-05 20:34:46"
+    }, {
+      "role" : "assistant",
+      "content" : "游戏结束，答案是：沉默",
+      "createdAt" : "2025-12-05 20:36:00"
+    } ],
+    "createdAt" : "2025-12-05 20:34:26",
+    "updatedAt" : "2025-12-05 20:36:00",
+    "status" : "FINISHED",
+    "aiGenerated" : true
+  }
+}
